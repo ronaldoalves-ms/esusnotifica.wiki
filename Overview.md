@@ -22,7 +22,7 @@ library(esusnotifica)
 dados_esus <- clean_esus(dados_esus)
 ```
 
-Esta função tem um único argumento que indica o data frame contendo os dados do e-SUS Notifica.
+Esta função possui um único argumento que indica o objeto data frame contendo os dados do e-SUS Notifica.
 
 ## Notas
 
