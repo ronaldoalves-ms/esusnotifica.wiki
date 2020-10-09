@@ -47,11 +47,20 @@ A função **clean_esus** realiza tarefas sequenciais de limpeza e enriqueciment
         - Outras datas < "2020-01-01".
 
   * Campos do tipo numérico:
+     + Recalcular a idade em anos completos, usando o intervalo de tempo entre a data de nascimento e a data de início dos sintomas.
 
+2. Regras de consistência:
+
+  * Se classificação final "confirmado laboratorial", transformar resultado do teste para "positivo".
+  * Se houver resultado do teste, transformar estado do teste para "concluído".
+  * Se não houver resultado do teste, na presença de informação sobre data da coleta, transformar estado do teste para "coletado".
+  * Se resultado do teste "positivo", transformar classificação final para "confirmado laboratorial".
+  * Se resultado do teste "negativo", na ausência de informação sobre classificação final, transformar classificação final para "descartado".
+  * Se resultado do teste "negativo ou indeterminado" e classificação final "confirmado laboratorial", transformar classificação final para "confirmado clínico-epidemiológico".
 
 ## Exemplo de aplicação
 
----- R Cloud
+---- inserir link para r-cloud
 
 ## Notas
 
