@@ -58,9 +58,12 @@ A função **clean_esus** realiza tarefas sequenciais de limpeza e enriqueciment
   * Se resultado do teste "negativo", na ausência de informação sobre classificação final, transformar classificação final para "descartado".
   * Se resultado do teste "negativo ou indeterminado" e classificação final "confirmado laboratorial", transformar classificação final para "confirmado clínico-epidemiológico".
 
-## Exemplo de aplicação
+3. Enriquecimento:
 
----- inserir link para r-cloud
+  * Criar variável "semEpiSintomas" - semana epidemiológica da data de início dos sintomas.
+  * _Criar variável "faixaEtaria"._
+  * _Criar variável "regiao"._
+  * _Criar uma variável binária para cada sintomas/condições pré-estabelecido na ficha de investigação._
 
 ## Notas
 
@@ -69,4 +72,3 @@ A função **clean_esus** realiza tarefas sequenciais de limpeza e enriqueciment
 + Maiores informações sobre o e-SUS Notifica estão disponíveis em https://datasus.saude.gov.br/notifica/.
 
 + O Ministério da Saúde disponibiliza os dados _anonimizados_ do e-SUS Notifica através do portal [openDataSUS](https://opendatasus.saude.gov.br/dataset/casos-nacionais).
-
