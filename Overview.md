@@ -38,6 +38,9 @@ A função **clean_esus** realiza tarefas sequenciais de limpeza e enriqueciment
 
   * Campos do tipo categórico:
      + Transformar categorias (n < 10) em valores numéricos.
+       - Ex. Sexo: 1 = Masculino, 2 = Feminino
+       - Ex. Profissional de Saúde: 1 = Sim, 0 = Não
+
      + Transformar nomes das UF de residência/notificação para siglas.
 
   * Campos do tipo data:
@@ -47,7 +50,7 @@ A função **clean_esus** realiza tarefas sequenciais de limpeza e enriqueciment
         - Outras datas < "2020-01-01".
 
   * Campos do tipo numérico:
-     + Recalcular a idade em anos completos, usando o intervalo de tempo entre a data de nascimento e a data de início dos sintomas.
+     + Recalcular idade em anos completos, usando o intervalo de tempo entre data de nascimento e data de início dos sintomas.
 
 2. Regras de consistência:
 
@@ -63,7 +66,7 @@ A função **clean_esus** realiza tarefas sequenciais de limpeza e enriqueciment
   * Criar variável "semEpiSintomas" - semana epidemiológica da data de início dos sintomas.
   * _Criar variável "faixaEtaria"._
   * _Criar variável "regiao"._
-  * _Criar uma variável binária para cada sintomas/condições pré-estabelecido na ficha de investigação._
+  * _Criar uma variável binária para cada sintoma/condição pré-estabelecido na ficha de investigação._
 
 ## Notas
 
@@ -71,4 +74,4 @@ A função **clean_esus** realiza tarefas sequenciais de limpeza e enriqueciment
 
 + Maiores informações sobre o e-SUS Notifica estão disponíveis em https://datasus.saude.gov.br/notifica/.
 
-+ O Ministério da Saúde disponibiliza os dados _anonimizados_ do e-SUS Notifica através do portal [openDataSUS](https://opendatasus.saude.gov.br/dataset/casos-nacionais).
++ O Ministério da Saúde disponibiliza dados _anonimizados_ do e-SUS Notifica através do portal [openDataSUS](https://opendatasus.saude.gov.br/dataset/casos-nacionais).
