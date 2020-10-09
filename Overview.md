@@ -28,6 +28,9 @@ Esta função tem um único argumento que indica o data frame contendo os dados 
 
 ## Notas
 
-A função **clean_esus** realiza a curadoria dos dados do e-SUS Notifica por meio dos códigos R disponíveis neste [link](https://github.com/ronaldoalves-ms/esusnotifica/blob/master/R/clean_esus.R).
+A função **clean_esus** realiza a curadoria dos dados do e-SUS Notifica por meio dos códigos R disponíveis neste [link](https://github.com/ronaldoalves-ms/esusnotifica/blob/master/R/clean_esus.R). 
 
-Esta função aplica tarefas de limpeza e enriquecimento dos dados do e-SUS Notifica, com o objetivo de prepará-lo para análises de vigilância em saúde.
+Esta função tem como objetivo principal preparar os dados do e-SUS Notifica para análises de vigilância em saúde.
+
+O Ministério da Saúde disponibiliza publicamente os dados anonimizados do e-SUS Notifica através do [openDataSUS](https://opendatasus.saude.gov.br/dataset/casos-nacionais).
+
