@@ -4,8 +4,6 @@ O pacote R **esusnotifica** inclui a função genérica **clean_esus** que execu
 
 O público-alvo do pacote **esusnotifica** abarca gestores e técnicos das Secretarias Estaduais e Municipais de Saúde e do Ministério da Saúde.
 
-Informações adicionais estão disponíveis em https://datasus.saude.gov.br/notifica/.
-
 ## Como instalar?
 
 Este pacote **em desenvolvimento** pode ser instalado no R executando os códigos abaixo:
@@ -28,9 +26,9 @@ Esta função tem um único argumento que indica o data frame contendo os dados 
 
 ## Notas
 
-A função **clean_esus** realiza a curadoria dos dados do e-SUS Notifica por meio dos códigos R disponíveis neste [link](https://github.com/ronaldoalves-ms/esusnotifica/blob/master/R/clean_esus.R). 
++ Informações adicionais sobre o e-SUS Notifica estão disponíveis em https://datasus.saude.gov.br/notifica/.
 
-Esta função tem como objetivo principal preparar os dados do e-SUS Notifica para análises de vigilância em saúde.
++ A função **clean_esus** realiza diversas tarefas de limpeza e enriquecimento dos dados do e-SUS Notifica, usando os códigos R disponíveis neste [link](https://github.com/ronaldoalves-ms/esusnotifica/blob/master/R/clean_esus.R). Esta função tem o objetivo principal de preparar os dados do e-SUS Notifica para análises com fins de vigilância em saúde.
 
-O Ministério da Saúde disponibiliza publicamente os dados anonimizados do e-SUS Notifica através do [openDataSUS](https://opendatasus.saude.gov.br/dataset/casos-nacionais).
++ O Ministério da Saúde disponibiliza publicamente os dados anonimizados do e-SUS Notifica através do portal [openDataSUS](https://opendatasus.saude.gov.br/dataset/casos-nacionais).
 
