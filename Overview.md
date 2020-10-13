@@ -54,11 +54,9 @@ A função **clean_esus** realiza tarefas sequenciais de limpeza e enriqueciment
 
 2. Regras de consistência:
 
-  * Se classificação final "confirmado laboratorial", transformar resultado do teste para "positivo".
   * Se houver resultado do teste, transformar estado do teste para "concluído".
   * Se não houver resultado do teste, na presença de informação sobre data da coleta, transformar estado do teste para "coletado".
   * Se resultado do teste "positivo", transformar classificação final para "confirmado laboratorial".
-  * Se resultado do teste "negativo", na ausência de informação sobre classificação final, transformar classificação final para "descartado".
   * Se resultado do teste "negativo ou indeterminado" e classificação final "confirmado laboratorial", transformar classificação final para "confirmado clínico-epidemiológico".
 
 3. Enriquecimento:
