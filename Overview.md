@@ -38,19 +38,19 @@ A função **clean_esus** realiza tarefas sequenciais de limpeza e enriqueciment
 
   * Campos do tipo categórico:
      + Transformar categorias (n < 10) em valores numéricos.
-       - Ex. Sexo: 1 = Masculino, 2 = Feminino
-       - Ex. Profissional de Saúde: 1 = Sim, 0 = Não
+       - Ex. Sexo: 1 = Masculino; 2 = Feminino
+       - Ex. Profissional de Saúde: 1 = Sim; 0 = Não
 
      + Transformar nomes das UF de residência/notificação para códigos numéricos.
 
   * Campos do tipo data:
      + Transformar datas/tempos em formato AAAA-MM-DD (ISO 8601).
      + Transformar valores implausíveis em dados faltantes.
-        - Data de nascimento < "1901-01-01".
-        - Outras datas < "2020-01-01".
+        - Data de nascimento < "1901-01-01"
+        - Outras datas < "2020-01-01"
 
   * Campos do tipo numérico:
-     + Recalcular idade em anos completos, usando o intervalo de tempo entre data de nascimento e data de início dos sintomas.
+     + Calcular idade em anos completos, usando o intervalo de tempo entre a data de nascimento e a data do início dos sintomas.
 
 2. Regras de consistência:
 
