@@ -41,7 +41,7 @@ A função **clean_esus** realiza tarefas sequenciais de limpeza e enriqueciment
        - Ex. Sexo: 1 = Masculino, 2 = Feminino
        - Ex. Profissional de Saúde: 1 = Sim, 0 = Não
 
-     + Transformar nomes das UF de residência/notificação para siglas.
+     + Transformar nomes das UF de residência/notificação para códigos numéricos.
 
   * Campos do tipo data:
      + Transformar datas/tempos em formato AAAA-MM-DD (ISO 8601).
@@ -61,10 +61,10 @@ A função **clean_esus** realiza tarefas sequenciais de limpeza e enriqueciment
 
 3. Enriquecimento:
 
-  * Criar variável "semEpiSintomas" - semana epidemiológica da data de início dos sintomas.
-  * _Criar variável "faixaEtaria"._
-  * _Criar variável "regiao"._
-  * _Criar uma variável binária para cada sintoma/condição pré-estabelecido na ficha de investigação._
+  * Criar variável "semEpiSintomas" - semana epidemiológica da data do início dos sintomas.
+  * Criar variável "faixaEtaria"
+  * Criar variável "regiao"
+  * _Criar uma variável binária para cada categoria das variáveis "sintomas" e "condicoes", pré-estabelecidas na ficha de investigação._
 
 ## Notas
 
