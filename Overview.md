@@ -58,12 +58,13 @@ A função **clean_esus** realiza tarefas sequenciais de limpeza e enriqueciment
   * Se não houver resultado do teste, na presença de informação sobre data da coleta, transformar estado do teste para "coletado".
   * Se resultado do teste "positivo", transformar classificação final para "confirmado laboratorial".
   * Se resultado do teste "negativo ou indeterminado" e classificação final "confirmado laboratorial", transformar classificação final para "confirmado clínico-epidemiológico".
+  * _inserir regra de consistência temporal entre as datas_
 
 3. Enriquecimento:
 
   * Criar variável "semEpiSintomas" - semana epidemiológica da data do início dos sintomas.
-  * Criar variável "faixaEtaria"
-  * Criar variável "regiao"
+  * Criar variável "faixaEtaria" - grupos etários com intervalos de 5 anos.
+  * Criar variável "regiao" - região de residência.
   * _Criar uma variável binária para cada categoria das variáveis "sintomas" e "condicoes", pré-estabelecidas na ficha de investigação._
 
 ## Notas
